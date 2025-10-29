@@ -1,0 +1,36 @@
+/* Write your CSS code here */
+.heading {
+  color: #1e293b;
+  font-size: 50px;
+}
+
+.content {
+  color: #475569;
+  font-size: 20px;
+  line-height: 38px;
+}
+
+.shop-container {
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+.clothes-img {
+  height: 500px;
+}
+
+.details {
+  width: 40%;
+}
+
+.shop-now-btn {
+  background-color: #0967d2;
+  color: #ffffff;
+  padding: 8px;
+  width: 150px;
+  border: 0px;
+  border-radius: 8px;
+}

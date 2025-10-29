@@ -1,0 +1,54 @@
+/* Write your CSS code here */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+  margin-right: 30px;
+  margin-left: 30px;
+  font-family: 'Roboto';
+}
+
+.website-logo {
+  height: 30px;
+  margin-left: 40px;
+}
+
+.header-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.elements {
+  font-weight: bold;
+  color: #64748b;
+}
+
+p {
+  margin-right: 20px;
+}
+
+.logout-btn {
+  background-color: #0967d2;
+  border: 0px;
+  color: #e6f6ff;
+  padding: 10px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  border-radius: 6px;
+  font-weight: bold;
+  width: 70px;
+  margin-right: 40px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-self: flex-end;
+  flex: 1;
+  list-style-type: none;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
